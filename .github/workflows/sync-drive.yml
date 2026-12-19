@@ -1,9 +1,6 @@
 name: Sync Novel Chapters from Google Drive
 
 on:
-  schedule:
-    # 每天日本时间 20:30（UTC 11:30）自动同步
-    - cron: "30 11 * * *"
   workflow_dispatch:
 
 permissions:
