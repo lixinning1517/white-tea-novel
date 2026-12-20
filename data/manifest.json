@@ -3,9 +3,9 @@
   "subtitle": "许霜线长篇同人续写 · 自第92章起",
   "tagline": "白茶花香、宜月三中的漫长日常，与第一千零一次表白。",
   "targetChapters": 260,
-  "updatedAt": "2026-12-19 18:37",
-  "storyChaptersCount": 0,
-  "totalChars": 0,
+  "updatedAt": "2026-12-20 15:43",
+  "storyChaptersCount": 11,
+  "totalChars": 41814,
   "chapters": [
     {
       "num": 0,
@@ -16,6 +16,116 @@
       "volumeRange": "前情提要",
       "chars": 549,
       "file": "data/chapters/ch000.json"
+    },
+    {
+      "num": 92,
+      "title": "帷幕落下后的后台，与电话区外的暴雨",
+      "fullTitle": "第92章 帷幕落下后的后台，与电话区外的暴雨",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 4505,
+      "file": "data/chapters/ch092.json"
+    },
+    {
+      "num": 93,
+      "title": "307寝室的潮气、周一早操与老马的眼神",
+      "fullTitle": "第93章 307寝室的潮气、周一早操与老马的眼神",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 4090,
+      "file": "data/chapters/ch093.json"
+    },
+    {
+      "num": 94,
+      "title": "物理课的受力分析、食堂一楼与三楼水房",
+      "fullTitle": "第94章 物理课的受力分析、食堂一楼与三楼水房",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 4566,
+      "file": "data/chapters/ch094.json"
+    },
+    {
+      "num": 95,
+      "title": "三楼后门的半杯热水与那把素白折叠伞",
+      "fullTitle": "第95章 三楼后门的半杯热水与那把素白折叠伞",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3479,
+      "file": "data/chapters/ch095.json"
+    },
+    {
+      "num": 96,
+      "title": "晚自习的红笔批注与307寝室的脱稿彩排",
+      "fullTitle": "第96章 晚自习的红笔批注与307寝室的脱稿彩排",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3452,
+      "file": "data/chapters/ch096.json"
+    },
+    {
+      "num": 97,
+      "title": "周二早读、主席台后台与国旗下的《宽容》",
+      "fullTitle": "第97章 周二早读、主席台后台与国旗下的《宽容》",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3999,
+      "file": "data/chapters/ch097.json"
+    },
+    {
+      "num": 98,
+      "title": "宜月日报的镜头、羊角发箍与食堂二楼的偶遇",
+      "fullTitle": "第98章 宜月日报的镜头、羊角发箍与食堂二楼的偶遇",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 4106,
+      "file": "data/chapters/ch098.json"
+    },
+    {
+      "num": 99,
+      "title": "物理随堂测、空桌肚里的便签与晚自习前的雨云",
+      "fullTitle": "第99章 物理随堂测、空桌肚里的便签与晚自习前的雨云",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3610,
+      "file": "data/chapters/ch099.json"
+    },
+    {
+      "num": 100,
+      "title": "周三雨停的早读、物理讲评与九十六分",
+      "fullTitle": "第100章 周三雨停的早读、物理讲评与九十六分",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3402,
+      "file": "data/chapters/ch100.json"
+    },
+    {
+      "num": 101,
+      "title": "下午的体育课、篮球场与被风吹落的草稿纸",
+      "fullTitle": "第101章 下午的体育课、篮球场与被风吹落的草稿纸",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3252,
+      "file": "data/chapters/ch101.json"
+    },
+    {
+      "num": 102,
+      "title": "宜月日报的豆腐块、大课间跑操与周五前夜",
+      "fullTitle": "第102章 宜月日报的豆腐块、大课间跑操与周五前夜",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3353,
+      "file": "data/chapters/ch102.json"
     }
   ]
 }
