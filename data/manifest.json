@@ -3,9 +3,9 @@
   "subtitle": "许霜线长篇同人续写 · 自第92章起",
   "tagline": "白茶花香、宜月三中的漫长日常，与第一千零一次表白。",
   "targetChapters": 260,
-  "updatedAt": "2026-12-20 15:43",
-  "storyChaptersCount": 11,
-  "totalChars": 41814,
+  "updatedAt": "2026-12-26 02:05",
+  "storyChaptersCount": 59,
+  "totalChars": 188464,
   "chapters": [
     {
       "num": 0,
@@ -126,6 +126,486 @@
       "volumeRange": "第92—155章",
       "chars": 3353,
       "file": "data/chapters/ch102.json"
+    },
+    {
+      "num": 103,
+      "title": "周五早读、蓝莓软糖与归来的同桌",
+      "fullTitle": "第103章 周五早读、蓝莓软糖与归来的同桌",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3003,
+      "file": "data/chapters/ch103.json"
+    },
+    {
+      "num": 104,
+      "title": "大课间的热风、连廊偶遇与食堂的冰镇酸梅汤",
+      "fullTitle": "第104章 大课间的热风、连廊偶遇与食堂的冰镇酸梅汤",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 2877,
+      "file": "data/chapters/ch104.json"
+    },
+    {
+      "num": 105,
+      "title": "周五下午的周测、值日表与梧桐大道的晚风",
+      "fullTitle": "第105章 周五下午的周测、值日表与梧桐大道的晚风",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3091,
+      "file": "data/chapters/ch105.json"
+    },
+    {
+      "num": 106,
+      "title": "周六上午的四节课、校门口的12路公交与市医院站",
+      "fullTitle": "第106章 周六上午的四节课、校门口的12路公交与市医院站",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3216,
+      "file": "data/chapters/ch106.json"
+    },
+    {
+      "num": 107,
+      "title": "餐桌上的清蒸鲈鱼、杜子涵的名字与卧室里的台灯",
+      "fullTitle": "第107章 餐桌上的清蒸鲈鱼、杜子涵的名字与卧室里的台灯",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3385,
+      "file": "data/chapters/ch107.json"
+    },
+    {
+      "num": 108,
+      "title": "周日午后的返校、307的泡面局与倒计时十一天",
+      "fullTitle": "第108章 周日午后的返校、307的泡面局与倒计时十一天",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3011,
+      "file": "data/chapters/ch108.json"
+    },
+    {
+      "num": 109,
+      "title": "倒计时十天、数学周测讲评与化学限时测",
+      "fullTitle": "第109章 倒计时十天、数学周测讲评与化学限时测",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 2639,
+      "file": "data/chapters/ch109.json"
+    },
+    {
+      "num": 110,
+      "title": "化学卷子的八十四分、二楼水房与白茶花香",
+      "fullTitle": "第110章 化学卷子的八十四分、二楼水房与白茶花香",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 1939,
+      "file": "data/chapters/ch110.json"
+    },
+    {
+      "num": 111,
+      "title": "周三的阴天、物理压轴题与307寝室的卧谈会",
+      "fullTitle": "第111章 周三的阴天、物理压轴题与307寝室的卧谈会",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 2706,
+      "file": "data/chapters/ch111.json"
+    },
+    {
+      "num": 112,
+      "title": "周四的物理讲评、老李的笑脸与倒计时七天",
+      "fullTitle": "第112章 周四的物理讲评、老李的笑脸与倒计时七天",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 2718,
+      "file": "data/chapters/ch112.json"
+    },
+    {
+      "num": 113,
+      "title": "周五的留校统计、明德楼书架与一张借出的作文提纲",
+      "fullTitle": "第113章 周五的留校统计、明德楼书架与一张借出的作文提纲",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3056,
+      "file": "data/chapters/ch113.json"
+    },
+    {
+      "num": 114,
+      "title": "周六的留校自习、公共电话区的报备与最后五天",
+      "fullTitle": "第114章 周六的留校自习、公共电话区的报备与最后五天",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 2604,
+      "file": "data/chapters/ch114.json"
+    },
+    {
+      "num": 115,
+      "title": "周日的半天清闲、操场边的绿豆冰沙与全员返校",
+      "fullTitle": "第115章 周日的半天清闲、操场边的绿豆冰沙与全员返校",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 2742,
+      "file": "data/chapters/ch115.json"
+    },
+    {
+      "num": 116,
+      "title": "冲刺周的第一天、三楼走廊还笔记与老马的考前叮嘱",
+      "fullTitle": "第116章 冲刺周的第一天、三楼走廊还笔记与老马的考前叮嘱",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 2723,
+      "file": "data/chapters/ch116.json"
+    },
+    {
+      "num": 117,
+      "title": "考前倒计时两天、食堂的清淡窗口与307寝室的安静夜",
+      "fullTitle": "第117章 考前倒计时两天、食堂的清淡窗口与307寝室的安静夜",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 2317,
+      "file": "data/chapters/ch117.json"
+    },
+    {
+      "num": 118,
+      "title": "周三的最后保温课、英语听力试音与倒计时一天",
+      "fullTitle": "第118章 周三的最后保温课、英语听力试音与倒计时一天",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 2317,
+      "file": "data/chapters/ch118.json"
+    },
+    {
+      "num": 119,
+      "title": "周四的大扫除、四楼考场踩点与走廊尽头的一句话",
+      "fullTitle": "第119章 周四的大扫除、四楼考场踩点与走廊尽头的一句话",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 2811,
+      "file": "data/chapters/ch119.json"
+    },
+    {
+      "num": 120,
+      "title": "期中联考第一天：语文的笔墨与下午的数学硬仗",
+      "fullTitle": "第120章 期中联考第一天：语文的笔墨与下午的数学硬仗",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3007,
+      "file": "data/chapters/ch120.json"
+    },
+    {
+      "num": 121,
+      "title": "期中联考第二天：物理的临界、四楼微风与化学反例",
+      "fullTitle": "第121章 期中联考第二天：物理的临界、四楼微风与化学反例",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3104,
+      "file": "data/chapters/ch121.json"
+    },
+    {
+      "num": 122,
+      "title": "终考铃声、搬回课桌的喧嚣与老张烧烤",
+      "fullTitle": "第122章 终考铃声、搬回课桌的喧嚣与老张烧烤",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 2796,
+      "file": "data/chapters/ch122.json"
+    },
+    {
+      "num": 123,
+      "title": "周日的半天归家、餐桌上的平静与周一返校前夜",
+      "fullTitle": "第123章 周日的半天归家、餐桌上的平静与周一返校前夜",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 2526,
+      "file": "data/chapters/ch123.json"
+    },
+    {
+      "num": 124,
+      "title": "周一的讲评课、卡顿的知学网平板与年级第57名",
+      "fullTitle": "第124章 周一的讲评课、卡顿的知学网平板与年级第57名",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3679,
+      "file": "data/chapters/ch124.json"
+    },
+    {
+      "num": 125,
+      "title": "公共电话区的报喜、三楼红榜与暮色里的“恭喜”",
+      "fullTitle": "第125章 公共电话区的报喜、三楼红榜与暮色里的“恭喜”",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3441,
+      "file": "data/chapters/ch125.json"
+    },
+    {
+      "num": 126,
+      "title": "五一假期的第一天、老街烧鸡与新华书店的午后",
+      "fullTitle": "第126章 五一假期的第一天、老街烧鸡与新华书店的午后",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3024,
+      "file": "data/chapters/ch126.json"
+    },
+    {
+      "num": 127,
+      "title": "五一假期的尾巴、青峰山的腿软与返校晚自习",
+      "fullTitle": "第127章 五一假期的尾巴、青峰山的腿软与返校晚自习",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 2937,
+      "file": "data/chapters/ch127.json"
+    },
+    {
+      "num": 128,
+      "title": "恢复跑操的烈日、机车启动与篮球赛名单",
+      "fullTitle": "第128章 恢复跑操的烈日、机车启动与篮球赛名单",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 2805,
+      "file": "data/chapters/ch128.json"
+    },
+    {
+      "num": 129,
+      "title": "五四青年节的广播、球场热身与露天连廊的晚风",
+      "fullTitle": "第129章 五四青年节的广播、球场热身与露天连廊的晚风",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3262,
+      "file": "data/chapters/ch129.json"
+    },
+    {
+      "num": 130,
+      "title": "周五晚自习的动能定理、周六补课与老街凉拌面",
+      "fullTitle": "第130章 周五晚自习的动能定理、周六补课与老街凉拌面",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3174,
+      "file": "data/chapters/ch130.json"
+    },
+    {
+      "num": 131,
+      "title": "周日的洗衣房、蓝莓软糖与周一的篮球赛前夜",
+      "fullTitle": "第131章 周日的洗衣房、蓝莓软糖与周一的篮球赛前夜",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 2386,
+      "file": "data/chapters/ch131.json"
+    },
+    {
+      "num": 132,
+      "title": "周二下午的一号球场、十二班的呐喊与背面的那行字",
+      "fullTitle": "第132章 周二下午的一号球场、十二班的呐喊与背面的那行字",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 4073,
+      "file": "data/chapters/ch132.json"
+    },
+    {
+      "num": 133,
+      "title": "周二晚自习的酸痛、307的云南白药与周三的机械能守恒",
+      "fullTitle": "第133章 周二晚自习的酸痛、307的云南白药与周三的机械能守恒",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3773,
+      "file": "data/chapters/ch133.json"
+    },
+    {
+      "num": 134,
+      "title": "周三午后的大风、物理实验室与露天连廊的擦肩",
+      "fullTitle": "第134章 周三午后的大风、物理实验室与露天连廊的擦肩",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3271,
+      "file": "data/chapters/ch134.json"
+    },
+    {
+      "num": 135,
+      "title": "周四的突击数学测、化学原电池与月考风声",
+      "fullTitle": "第135章 周四的突击数学测、化学原电池与月考风声",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3670,
+      "file": "data/chapters/ch135.json"
+    },
+    {
+      "num": 136,
+      "title": "周五的数学讲评、一百零八分与傍晚的雷阵雨",
+      "fullTitle": "第136章 周五的数学讲评、一百零八分与傍晚的雷阵雨",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3685,
+      "file": "data/chapters/ch136.json"
+    },
+    {
+      "num": 137,
+      "title": "周六的物理十题、三楼午后与轻杆的两种方向",
+      "fullTitle": "第137章 周六的物理十题、三楼午后与轻杆的两种方向",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3781,
+      "file": "data/chapters/ch137.json"
+    },
+    {
+      "num": 138,
+      "title": "周日的短袖校服、餐桌闲话与五月第三周前夜",
+      "fullTitle": "第138章 周日的短袖校服、餐桌闲话与五月第三周前夜",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3230,
+      "file": "data/chapters/ch138.json"
+    },
+    {
+      "num": 139,
+      "title": "换上夏季校服的周一、朱鹏的XL码与夏季作息第一天",
+      "fullTitle": "第139章 换上夏季校服的周一、朱鹏的XL码与夏季作息第一天",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3205,
+      "file": "data/chapters/ch139.json"
+    },
+    {
+      "num": 140,
+      "title": "周二的化学反应速率、老冰棍与三楼水房的微风",
+      "fullTitle": "第140章 周二的化学反应速率、老冰棍与三楼水房的微风",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3506,
+      "file": "data/chapters/ch140.json"
+    },
+    {
+      "num": 141,
+      "title": "周三的英语听写、树荫下的羽毛球与倒计时十一天",
+      "fullTitle": "第141章 周三的英语听写、树荫下的羽毛球与倒计时十一天",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 2793,
+      "file": "data/chapters/ch141.json"
+    },
+    {
+      "num": 142,
+      "title": "倒计时十天、数学讲评与周五傍晚的凉风",
+      "fullTitle": "第142章 倒计时十天、数学讲评与周五傍晚的凉风",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3055,
+      "file": "data/chapters/ch142.json"
+    },
+    {
+      "num": 143,
+      "title": "周六的化学平衡图、阅览室的《人间草木》与周日返校",
+      "fullTitle": "第143章 周六的化学平衡图、阅览室的《人间草木》与周日返校",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 2979,
+      "file": "data/chapters/ch143.json"
+    },
+    {
+      "num": 144,
+      "title": "酷热的周一跑操、化学九十二分与晚自习跳闸的十五分钟",
+      "fullTitle": "第144章 酷热的周一跑操、化学九十二分与晚自习跳闸的十五分钟",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3328,
+      "file": "data/chapters/ch144.json"
+    },
+    {
+      "num": 145,
+      "title": "考前最后的周日、五月月考与发涩的数学压轴题",
+      "fullTitle": "第145章 考前最后的周日、五月月考与发涩的数学压轴题",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 2663,
+      "file": "data/chapters/ch145.json"
+    },
+    {
+      "num": 146,
+      "title": "知学网的第六十三名、307的安静夜与楼梯口的轻声",
+      "fullTitle": "第146章 知学网的第六十三名、307的安静夜与楼梯口的轻声",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3544,
+      "file": "data/chapters/ch146.json"
+    },
+    {
+      "num": 147,
+      "title": "六一儿童节的知了声、餐桌上的敲打与期末倒计时",
+      "fullTitle": "第147章 六一儿童节的知了声、餐桌上的敲打与期末倒计时",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3444,
+      "file": "data/chapters/ch147.json"
+    },
+    {
+      "num": 148,
+      "title": "高考腾考场的六月、四分钟的规矩与闷热晚自习",
+      "fullTitle": "第148章 高考腾考场的六月、四分钟的规矩与闷热晚自习",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 2806,
+      "file": "data/chapters/ch148.json"
+    },
+    {
+      "num": 149,
+      "title": "六月中旬的全班合照、307的冰镇西瓜与考前最后的偶遇",
+      "fullTitle": "第149章 六月中旬的全班合照、307的冰镇西瓜与考前最后的偶遇",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3428,
+      "file": "data/chapters/ch149.json"
+    },
+    {
+      "num": 150,
+      "title": "期末联考第一天：六月的考场与数学的回马枪",
+      "fullTitle": "第150章 期末联考第一天：六月的考场与数学的回马枪",
+      "volumeId": 1,
+      "volumeName": "第一卷 · 高一下（十二班与前六十）",
+      "volumeRange": "第92—155章",
+      "chars": 3120,
+      "file": "data/chapters/ch150.json"
     }
   ]
 }
